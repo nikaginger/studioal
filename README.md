@@ -1,5 +1,24 @@
-# Vue 3 + TypeScript + Vite
+# FormGenerator Project
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Небольшой компонент формы на Vue 3 с валидацией. Поддерживает текстовые поля, email, пароль, select и чекбоксы. Валидация реализована на уровне модели и поддерживает обязательные поля, минимальную длину и паттерны.
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+## Установка
+
+```bash
+git clone <репозиторий>
+cd <папка-проекта>
+npm install
+```
+
+## Запуск
+```
+npm run dev
+```
+После запуска проект будет доступен по адресу, указанному в терминале (обычно http://localhost:5173
+).
+
+## Использование
+Импортируйте компонент и передайте схему формы (и функцию onSubmit) через props:
+```ts
+<FormGenerator :schema="formSchema" @submit="onSubmit" />
+```
